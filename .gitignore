@@ -1,0 +1,12 @@
+build/
+bin/
+obj/
+*.user
+*.suo
+*.VC.db
+*.dll
+*.exe
+*.lib
+*.pdb
+*.ilk
+*.exp
